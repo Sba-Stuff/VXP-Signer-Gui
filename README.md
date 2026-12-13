@@ -78,7 +78,7 @@ This installs `pyinstaller` + `tkinterdnd2` and produces a single windowed
 
 The Nokia doesn't show it anywhere. Easiest ways:
 
-- Dial `*#06#` on some phones (shows IMEI, **not** IMSI — don't mix them up. For IMSI, You can try and dial this code: *#*#4636#*#* on Android);
+- Dial `*#06#` on some phones (shows IMEI, **not** IMSI — don't mix them up. For IMSI, You can try and dial this code: `*#*#4636#*#*` on Android);
 - Put the SIM in an Android phone and read it over adb:
   `service call iphonesubinfo N` (the method number varies by Android version —
   the nokia216-new-life repo has a `tools/get_imsi.py` that tries a range and decodes the result);
